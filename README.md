@@ -35,4 +35,3 @@ npm run build
 npm run preview
 ```
 
-You can find me on [GitHub](https://github.com/Mahir3008).
