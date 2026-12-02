@@ -1,20 +1,46 @@
-<<<<<<< HEAD
-# React + Vite
+# Mahir Lodhia — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A single-page portfolio website introducing Mahir Lodhia and his work in web development, custom software, Python AI, and Roblox game development. Visitors can browse services, skills, and education, then get in touch through WhatsApp or email or visit GitHub.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive portfolio layout with Services, Skills, Education, and Contact sections
+- Animated scroll progress and section reveal effects
+- Interactive service cards and a scrolling technology ticker
+- Contact links for WhatsApp, email, and GitHub
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript and CSS
+- Lucide React icons
 
-## Expanding the Oxlint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# My_New_Portfolio
->>>>>>> 0f29e2244789f708003b33872570318ff8d701f3
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL printed in the terminal (usually `http://localhost:5173`).
+
+## Available commands
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Create a production build in dist/
+npm run preview  # Preview the production build locally
+npm run lint     # Lint the project
+```
+
+## Update portfolio content
+
+Edit `src/App.jsx` to update the services, skills, education, and contact links. Edit `src/index.css` to change the site-wide styles.

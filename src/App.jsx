@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import {
   Code2,
   Gamepad2,
@@ -377,6 +378,7 @@ export default function App() {
           © {new Date().getFullYear()} Mahir Lodhia • Built with React &amp; Vite
         </div>
       </footer>
+      <SpeedInsights />
     </>
   );
 }
